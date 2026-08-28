@@ -5,7 +5,7 @@
 **Harshal Saudagar**
 Data Analyst | Python | SQL | Power BI | Machine Learning
 
-[LinkedIn](https://linkedin.com/in/harshal-saudagar) • [GitHub](https://github.com/harshalgit2005) • [Portfolio](https://harshalgit2005.github.io/portfolio/) • [Email](mailto:harshalsaudagar864@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/harshalsaudagar/) • [GitHub](https://github.com/harshalgit2005) • [Portfolio](https://harshalgit2005.github.io/portfolio/) • [Email](mailto:harshalsaudagar864@gmail.com)
 
 ---
 
@@ -210,4 +210,4 @@ A condensed, stakeholder-facing version of this analysis — covering the same c
 **Harshal Saudagar**
 Data Analyst | Python | SQL | Power BI | Machine Learning
 
-[LinkedIn](https://linkedin.com/in/harshal-saudagar) • [GitHub](https://github.com/harshalgit2005) • [Portfolio](https://harshalgit2005.github.io/portfolio/) • Email: [harshalsaudagar864@gmail.com](mailto:harshalsaudagar864@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/harshalsaudagar/) • [GitHub](https://github.com/harshalgit2005) • [Portfolio](https://harshalgit2005.github.io/portfolio/) • Email: [harshalsaudagar864@gmail.com](mailto:harshalsaudagar864@gmail.com)
